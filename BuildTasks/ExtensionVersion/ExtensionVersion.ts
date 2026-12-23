@@ -22,7 +22,7 @@ if (extensionVersionOverrideVariable) {
     const version = tl.getVariable(extensionVersionOverrideVariable);
 
     if (version) {
-        console.log(`Ignoring Marketplace version and using supplied override: ${version}.`);
+        tl.writeExternalOutput(`Ignoring Marketplace version and using supplied override: ${version}.\n`, { source: "remote" });
         setVersion(version);
         usingOverride = true;
     }
@@ -49,8 +49,8 @@ async function run() {
                 const json = JSON.parse(outputStream.jsonString);
                 let version: string = json.versions[0].version;
 
-                console.log(`Latest version   : ${version}.`);
-                console.log(`Requested action : ${versionAction}.`);
+                tl.writeExternalOutput(`Latest version   : ${version}.\n`, { source: "remote" });
+                tl.writeExternalOutput(`Requested action : ${versionAction}.\n`, { source: "remote" });
 
                 if (versionAction !== "None") {
                     let versionparts: number[] = version.split(".").map(v => +v);
