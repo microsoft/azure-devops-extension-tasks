@@ -15,6 +15,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
         - 'github/codeql-action@536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
+        - 'ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5'
         - 'ossf/scorecard-action@v2.6.0'
 dependencies:
     'actions/cache@v6.1.0':
@@ -57,6 +58,11 @@ dependencies:
         commit: 'sha1-811981eec3c108f41783f194522fde91a34301a4'
         owner_id: 4173387
         repo_id: 1109249632
+    'ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5':
+        ref: 'v2.6.0'
+        commit: 'sha1-23f22cd43608bae7a1f1fa2603d7314dee9538a5'
+        owner_id: 67707773
+        repo_id: 421101922
     'ossf/scorecard-action@v2.6.0':
         ref: 'v2.6.0'
         commit: 'sha1-23f22cd43608bae7a1f1fa2603d7314dee9538a5'
