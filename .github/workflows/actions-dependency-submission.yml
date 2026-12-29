@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: jessehouwing/actions-dependency-submission@v2.0.2
+      - uses: jessehouwing/actions-dependency-submission@811981eec3c108f41783f194522fde91a34301a4 # v2.0.2
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/dependency-review-action@v5.0.1
