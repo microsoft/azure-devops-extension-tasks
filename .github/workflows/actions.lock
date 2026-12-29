@@ -8,6 +8,7 @@ workflows:
         - 'actions/dependency-review-action@v5.0.1'
         - 'jessehouwing/actions-dependency-submission@v2.0.2'
     '.github/workflows/renovate.yml':
+        - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
         - 'actions/cache@v6.1.0'
         - 'actions/setup-node@v7.2.0'
     '.github/workflows/scorecard.yml':
@@ -16,6 +17,11 @@ workflows:
         - 'github/codeql-action@v4.39.7'
         - 'ossf/scorecard-action@v2.6.0'
 dependencies:
+    'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9':
+        ref: 'v6.1.0'
+        commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
+        owner_id: 44036562
+        repo_id: 215566462
     'actions/cache@v6.1.0':
         ref: 'v6.1.0'
         commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
