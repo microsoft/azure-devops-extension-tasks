@@ -46,7 +46,7 @@
     "globals": "^17.15.0",
     "tfx-cli": "^0.24.2",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "overrides": {
     "qs": "^6.17.1",
